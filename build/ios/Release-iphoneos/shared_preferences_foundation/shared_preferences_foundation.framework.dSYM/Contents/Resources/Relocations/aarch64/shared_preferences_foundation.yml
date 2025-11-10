@@ -1,0 +1,64 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/zhouyanan/Desktop/HOS/ColorfulCalculator/colorful_calculator/build/ios/Release-iphoneos/shared_preferences_foundation/shared_preferences_foundation.framework/shared_preferences_foundation'
+relocations:
+  - { offset: 0x5E2F4, size: 0x8, addend: 0x0, symName: _shared_preferences_foundationVersionString, symObjAddr: 0x0, symBinAddr: 0xA4B0, symSize: 0x0 }
+  - { offset: 0x5E329, size: 0x8, addend: 0x0, symName: _shared_preferences_foundationVersionNumber, symObjAddr: 0x40, symBinAddr: 0xA4F0, symSize: 0x0 }
+  - { offset: 0x5E382, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation10nilOrValue33_CCD8851934D588835E18C29B514F4159LLyxSgypSglFSaySSG_Tg5', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xEC }
+  - { offset: 0x5E6AA, size: 0x8, addend: 0x0, symName: '_$sypSgAAIegn_Iegng_yXlSgABIeyBy_IeyByy_TR', symObjAddr: 0x28C, symBinAddr: 0x428C, symSize: 0xC8 }
+  - { offset: 0x5E6C2, size: 0x8, addend: 0x0, symName: '_$syXlSgIeyBy_ypSgIegn_TR', symObjAddr: 0x354, symBinAddr: 0x4354, symSize: 0xD8 }
+  - { offset: 0x5E6DA, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupCMa', symObjAddr: 0xDD0, symBinAddr: 0x4DD0, symSize: 0x20 }
+  - { offset: 0x5E7BF, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFSS_Tg5', symObjAddr: 0x154C, symBinAddr: 0x554C, symSize: 0xE0 }
+  - { offset: 0x5E842, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFSSSg_Tg5', symObjAddr: 0x162C, symBinAddr: 0x562C, symSize: 0xC8 }
+  - { offset: 0x5E8B1, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFSS_Tg5', symObjAddr: 0x16F4, symBinAddr: 0x56F4, symSize: 0x64 }
+  - { offset: 0x5E8DE, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFSSSg_Tg5', symObjAddr: 0x1758, symBinAddr: 0x5758, symSize: 0x90 }
+  - { offset: 0x5E925, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledName, symObjAddr: 0x2008, symBinAddr: 0x6008, symSize: 0x44 }
+  - { offset: 0x5E939, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation15UserDefaultsApi_pWOb', symObjAddr: 0x204C, symBinAddr: 0x604C, symSize: 0x18 }
+  - { offset: 0x5E94D, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation15UserDefaultsApi_pWOc', symObjAddr: 0x2064, symBinAddr: 0x6064, symSize: 0x44 }
+  - { offset: 0x5E961, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU4_TA', symObjAddr: 0x20CC, symBinAddr: 0x60CC, symSize: 0x8 }
+  - { offset: 0x5E975, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x20D4, symBinAddr: 0x60D4, symSize: 0x10 }
+  - { offset: 0x5E989, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x20E4, symBinAddr: 0x60E4, symSize: 0x8 }
+  - { offset: 0x5E99D, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU3_TA', symObjAddr: 0x20EC, symBinAddr: 0x60EC, symSize: 0x8 }
+  - { offset: 0x5E9B1, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU2_TA', symObjAddr: 0x20F4, symBinAddr: 0x60F4, symSize: 0x8 }
+  - { offset: 0x5E9C5, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU1_TA', symObjAddr: 0x20FC, symBinAddr: 0x60FC, symSize: 0x8 }
+  - { offset: 0x5E9D9, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU0_TA', symObjAddr: 0x2104, symBinAddr: 0x6104, symSize: 0x8 }
+  - { offset: 0x5E9ED, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU_TA', symObjAddr: 0x210C, symBinAddr: 0x610C, symSize: 0x8 }
+  - { offset: 0x5EA01, size: 0x8, addend: 0x0, symName: '_$sypWOb', symObjAddr: 0x2158, symBinAddr: 0x6158, symSize: 0x10 }
+  - { offset: 0x5EA15, size: 0x8, addend: 0x0, symName: ___swift_project_boxed_opaque_existential_0, symObjAddr: 0x2168, symBinAddr: 0x6168, symSize: 0x24 }
+  - { offset: 0x5EA29, size: 0x8, addend: 0x0, symName: '_$sypWOc', symObjAddr: 0x21AC, symBinAddr: 0x61AC, symSize: 0x3C }
+  - { offset: 0x5EA3D, size: 0x8, addend: 0x0, symName: '_$sSD8IteratorV8_VariantOySSyp__GWOe', symObjAddr: 0x21E8, symBinAddr: 0x61E8, symSize: 0x8 }
+  - { offset: 0x5EA51, size: 0x8, addend: 0x0, symName: '_$sypSgWOd', symObjAddr: 0x222C, symBinAddr: 0x622C, symSize: 0x48 }
+  - { offset: 0x5EA65, size: 0x8, addend: 0x0, symName: '_$sSo6NSNullCMa', symObjAddr: 0x2274, symBinAddr: 0x6274, symSize: 0x44 }
+  - { offset: 0x5EA79, size: 0x8, addend: 0x0, symName: '_$syXlSgIeyBy_ypSgIegn_TRTA', symObjAddr: 0x22DC, symBinAddr: 0x62DC, symSize: 0x8 }
+  - { offset: 0x5EB7D, size: 0x8, addend: 0x0, symName: '_$ss17_dictionaryUpCastySDyq0_q1_GSDyxq_GSHRzSHR0_r2_lFSS_ypSSSgypSgTg5', symObjAddr: 0xDF0, symBinAddr: 0x4DF0, symSize: 0x75C }
+  - { offset: 0x5EE2B, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU_', symObjAddr: 0xEC, symBinAddr: 0x40EC, symSize: 0x1A0 }
+  - { offset: 0x5EFA8, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU0_', symObjAddr: 0x42C, symBinAddr: 0x442C, symSize: 0x204 }
+  - { offset: 0x5F18F, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU1_', symObjAddr: 0x630, symBinAddr: 0x4630, symSize: 0x20C }
+  - { offset: 0x5F383, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU2_', symObjAddr: 0x83C, symBinAddr: 0x483C, symSize: 0x210 }
+  - { offset: 0x5F57C, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU3_', symObjAddr: 0xA4C, symBinAddr: 0x4A4C, symSize: 0x1C4 }
+  - { offset: 0x5F78F, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZyypSg_yAJctcfU4_', symObjAddr: 0xC10, symBinAddr: 0x4C10, symSize: 0x1B0 }
+  - { offset: 0x5F96E, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupCfD', symObjAddr: 0xDC0, symBinAddr: 0x4DC0, symSize: 0x10 }
+  - { offset: 0x5FA07, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation20UserDefaultsApiSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryK0_p_AA0deF0_pSgtFZTf4nnd_n', symObjAddr: 0x17E8, symBinAddr: 0x57E8, symSize: 0x820 }
+  - { offset: 0x5FCD2, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginC8register4withySo07FlutterF9Registrar_p_tFZ', symObjAddr: 0x0, symBinAddr: 0x6320, symSize: 0xA4 }
+  - { offset: 0x5FDFD, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginCMa', symObjAddr: 0xC4, symBinAddr: 0x63E4, symSize: 0x20 }
+  - { offset: 0x5FE7F, size: 0x8, addend: 0x0, symName: '_$ss17_NativeDictionaryV4copyyyFSS_ypTg5', symObjAddr: 0x378, symBinAddr: 0x6698, symSize: 0x1F4 }
+  - { offset: 0x5FF48, size: 0x8, addend: 0x0, symName: '_$ss17_NativeDictionaryV20_copyOrMoveAndResize8capacity12moveElementsySi_SbtFSS_ypTg5', symObjAddr: 0x56C, symBinAddr: 0x688C, symSize: 0x328 }
+  - { offset: 0x60051, size: 0x8, addend: 0x0, symName: '_$sSh8_VariantV6insertySb8inserted_x17memberAfterInserttxnFSS_Tg5', symObjAddr: 0x894, symBinAddr: 0x6BB4, symSize: 0x198 }
+  - { offset: 0x60130, size: 0x8, addend: 0x0, symName: '_$ss10_NativeSetV9insertNew_2at8isUniqueyxn_s10_HashTableV6BucketVSbtFSS_Tg5', symObjAddr: 0xA2C, symBinAddr: 0x6D4C, symSize: 0x1A4 }
+  - { offset: 0x60219, size: 0x8, addend: 0x0, symName: '_$ss10_NativeSetV4copyyyFSS_Tg5', symObjAddr: 0xBD0, symBinAddr: 0x6EF0, symSize: 0x1AC }
+  - { offset: 0x602A1, size: 0x8, addend: 0x0, symName: '_$ss10_NativeSetV13copyAndResize8capacityySi_tFSS_Tg5', symObjAddr: 0xD7C, symBinAddr: 0x709C, symSize: 0x2A8 }
+  - { offset: 0x60347, size: 0x8, addend: 0x0, symName: '_$ss10_NativeSetV6resize8capacityySi_tFSS_Tg5', symObjAddr: 0x1024, symBinAddr: 0x7344, symSize: 0x2D8 }
+  - { offset: 0x60412, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation15UserDefaultsApi_pSgWOh', symObjAddr: 0x12FC, symBinAddr: 0x761C, symSize: 0x40 }
+  - { offset: 0x6052E, size: 0x8, addend: 0x0, symName: '_$sSS_yptWOc', symObjAddr: 0x1A40, symBinAddr: 0x7CB0, symSize: 0x48 }
+  - { offset: 0x6059F, size: 0x8, addend: 0x0, symName: '_$sSh8containsySbxFSS_Tg5', symObjAddr: 0x1A0, symBinAddr: 0x64C0, symSize: 0x13C }
+  - { offset: 0x60664, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_ypTt0g5Tf4g_n', symObjAddr: 0x1380, symBinAddr: 0x765C, symSize: 0x100 }
+  - { offset: 0x6078E, size: 0x8, addend: 0x0, symName: '_$sShyShyxGqd__nc7ElementQyd__RszSTRd__lufCSS_SaySSGTt0g5Tf4g_n', symObjAddr: 0x1480, symBinAddr: 0x775C, symSize: 0x94 }
+  - { offset: 0x609A7, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginC8register4withySo07FlutterF9Registrar_p_tFZ', symObjAddr: 0x0, symBinAddr: 0x6320, symSize: 0xA4 }
+  - { offset: 0x60A18, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginCACycfC', symObjAddr: 0xA4, symBinAddr: 0x63C4, symSize: 0x20 }
+  - { offset: 0x60AA2, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginC8register4withySo07FlutterF9Registrar_p_tFZTo', symObjAddr: 0xE4, symBinAddr: 0x6404, symSize: 0xBC }
+  - { offset: 0x60B0D, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginCACycfc', symObjAddr: 0x2DC, symBinAddr: 0x65FC, symSize: 0x30 }
+  - { offset: 0x60B40, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginCACycfcTo', symObjAddr: 0x30C, symBinAddr: 0x662C, symSize: 0x3C }
+  - { offset: 0x60B75, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginCfD', symObjAddr: 0x348, symBinAddr: 0x6668, symSize: 0x30 }
+  - { offset: 0x60BCB, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginC11getAllPrefs6prefix9allowListSDySSypGSS_SaySSGSgtFTf4nnd_n', symObjAddr: 0x1514, symBinAddr: 0x77F0, symSize: 0x4C0 }
+  - { offset: 0x60E17, size: 0x8, addend: 0x0, symName: '_$s29shared_preferences_foundation23SharedPreferencesPluginC5clear6prefix9allowListSbSS_SaySSGSgtFTf4nnd_n', symObjAddr: 0x1A88, symBinAddr: 0x7CF8, symSize: 0x28C }
+...
